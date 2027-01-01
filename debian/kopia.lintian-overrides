@@ -1,0 +1,5 @@
+kopia: copyright-without-copyright-notice
+kopia: initial-upload-closes-no-bugs
+kopia: no-manual-page
+kopia: statically-linked-binary
+kopia: zero-byte-file-in-doc-directory
